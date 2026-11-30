@@ -198,7 +198,7 @@ manager.onProgress = (url, loaded, total) => {
 };
 
 const loader = new GLTFLoader(manager);
-loader.load('maid2.glb', (gltf) => {
+loader.load('maid2.glb?v=20261201-1', (gltf) => {
   const model = gltf.scene;
   model.traverse((o) => {
     if (o.isMesh) {
